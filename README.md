@@ -1,6 +1,6 @@
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=venom&height=155&color=0:241044,50:4C1D95,100:7C3AED&text=Yabets%20Melese&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER&descSize=11&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=155\&color=0:241044,50:4C1D95,100:7C3AED\&text=Yabets%20Melese\&fontColor=FFFFFF\&fontSize=46\&fontAlignY=45\&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER\&descSize=11\&descAlignY=68\&animation=fadeIn)" width="100%" alt=""/>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=155&color=0:241044,50:4C1D95,100:7C3AED&text=Yabets%20Melese&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER&descSize=11&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=155\&color=0:241044,50:4C1D95,100:7C3AED\&text=Yabets%20Melese\&fontColor=FFFFFF\&fontSize=46\&fontAlignY=45\&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER\&descSize=11\&descAlignY=68\&animation=fadeIn)" width="100%" alt="Yabets Melese"/>
 
 
 \
