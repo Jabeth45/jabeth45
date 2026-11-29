@@ -1,115 +1,137 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=155&color=0:241044,50:4C1D95,100:7C3AED&text=Yabets%20Melese&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER&descSize=11&descAlignY=68&animation=fadeIn" width="100%" alt="Animated profile header"/>
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=155&color=0:241044,50:4C1D95,100:7C3AED&text=Yabets%20Melese&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER&descSize=11&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=155\&color=0:241044,50:4C1D95,100:7C3AED\&text=Yabets%20Melese\&fontColor=FFFFFF\&fontSize=46\&fontAlignY=45\&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER\&descSize=11\&descAlignY=68\&animation=fadeIn)" width="100%" alt=""/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://yabets-melese.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jabeth45/)
-[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meleseyabets@gmail.com)
 
-</div>
+\
 
----
 
-### `$ whoami`
-
-Software Engineering student interested in building practical applications, understanding complex systems, and developing reliable software.
-
-I enjoy working across software development, cybersecurity, and cloud technologies, combining practical engineering with continuous learning.
-
-```yaml
-roles:
-  - Software Engineer
-  - Cybersecurity Enthusiast
-  - Full-Stack Developer
-
-interests:
-  - Software Development
-  - Application Security
-  - Cloud Computing
-  - Systems & Infrastructure
-
-currently:
-  - AWS
-  - Linux & Networking
-  - DevOps
-  - Rust & Solana
-```
+\</div>
 
 ---
 
-### `$ ls ./tech-stack`
+## About Me
 
-**Languages**
+I'm a Software Engineering student interested in building practical software, exploring cybersecurity, and understanding how technology works.
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python&theme=dark" alt="Languages"/>
-</p>
+I enjoy developing full-stack applications, experimenting with different technologies, and exploring ways to make systems more secure, reliable, and useful.
 
-**Web Development**
+My interests extend across software engineering, application security, cloud computing, and systems development.
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,nodejs&theme=dark" alt="Web development"/>
-</p>
+## Technical Skills
 
-**Databases & Tools**
+**Programming Languages**
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,supabase,docker,git,github,linux&theme=dark" alt="Databases and tools"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,python,rust&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,js,python,rust\&theme=dark)" alt="Programming languages"/>
+\</p>
 
-**Security Tools**
+**Frontend Development**
 
-<p>
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-214478?style=flat-square"/>
-<img src="https://img.shields.io/badge/sqlmap-6D28D9?style=flat-square"/>
-</p>
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap\&theme=dark)" alt="Frontend technologies"/>
+\</p>
+
+**Backend & APIs**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,python&theme=dark](https://skillicons.dev/icons?i=nodejs,python\&theme=dark)" alt="Backend technologies"/>
+\</p>
+
+- REST APIs
+- Web Audio API
+- Telegram Bot API
+- YouTube Data API
+- Browser Local Storage
+
+**Databases**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=postgres,supabase&theme=dark](https://skillicons.dev/icons?i=postgres,supabase\&theme=dark)" alt="Databases"/>
+\</p>
+
+**Cybersecurity & Systems**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=linux,docker&theme=dark](https://skillicons.dev/icons?i=linux,docker\&theme=dark)" alt="Systems tools"/>
+\</p>
+
+\<p>
+\<img src="[https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square\&logo=burpsuite\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Nmap-214478?style=flat-square](https://img.shields.io/badge/Nmap-214478?style=flat-square)"/>
+\<img src="[https://img.shields.io/badge/sqlmap-6D28D9?style=flat-square](https://img.shields.io/badge/sqlmap-6D28D9?style=flat-square)"/>
+\</p>
+
+- Web application security
+- Networking fundamentals
+- Linux administration
+- Security testing fundamentals
+
+**Development Tools**
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" alt="Development tools"/>
+\</p>
 
 ---
 
-### `$ cat learning.log`
+## Areas of Interest
 
-- Web application security and defensive security.
+- **Software Engineering:** Application development, programming, and problem-solving.
+- **Cybersecurity:** Web application security, networking, and defensive security.
+- **Cloud Computing:** AWS, infrastructure, and deployment.
+- **Systems & DevOps:** Linux, Docker, automation, and system fundamentals.
+- **Blockchain Development:** Rust and Solana ecosystem.
+
+## Currently Learning
+
 - AWS and cloud infrastructure.
-- Linux, networking, and DevOps.
+- Linux and networking.
+- Web application security.
+- DevOps and deployment practices.
 - Rust and Solana development.
 
----
+## Training & Education
 
-### `$ cat training.log`
-
+- **Software Engineering** — University studies.
 - **INSA Cybersecurity Summer Camp** — CTC, 5th Batch.
 - **5 Million Ethiopian Coders** — Completed.
 - **Solana Rust Bootcamp** — Dev3pack, ongoing.
 
 ---
 
-### `$ git status`
+## GitHub Statistics
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jabeth45&show_icons=true&hide_border=true&bg_color=101018&title_color=8B5CF6&icon_color=6D28D9&text_color=FFFFFF&rank_icon=github" width="75%" alt="GitHub statistics"/>
+\<img src="[https://github-readme-stats.vercel.app/api?username=Jabeth45&show_icons=true&hide_border=true&bg_color=101018&title_color=8B5CF6&icon_color=6D28D9&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Jabeth45\&show_icons=true\&hide_border=true\&bg_color=101018\&title_color=8B5CF6\&icon_color=6D28D9\&text_color=FFFFFF\&rank_icon=github)" width="75%" alt="GitHub statistics"/>
 
-</div>
+\<br/>\<br/>
 
----
+\<img src="[https://streak-stats.demolab.com?user=Jabeth45&hide_border=true&background=101018&ring=8B5CF6&fire=6D28D9&currStreakLabel=8B5CF6&sideLabels=A7A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A7A3B8](https://streak-stats.demolab.com?user=Jabeth45\&hide_border=true\&background=101018\&ring=8B5CF6\&fire=6D28D9\&currStreakLabel=8B5CF6\&sideLabels=A7A3B8\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=A7A3B8)" width="75%" alt="GitHub streak"/>
 
-### `$ ./contributions.sh`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Jabeth45/Jabeth45/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake"/>
-
-</div>
+\</div>
 
 ---
 
-### `$ ./connect.sh`
+## Contribution Activity
 
-<div align="center">
+\<div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://yabets-melese.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jabeth45/)
-[![Email](https://img.shields.io/badge/Email-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:meleseyabets@gmail.com)
+\<img src="[https://raw.githubusercontent.com/Jabeth45/Jabeth45/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Jabeth45/Jabeth45/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="GitHub contribution animation"/>
 
-</div>
+\</div>
+
+---
+
+## Let's Connect
+
+I'm open to connecting with developers, cybersecurity enthusiasts, and people working on interesting projects.
+
+\<div align="center">
+
+
+\
+
+
+\</div>
