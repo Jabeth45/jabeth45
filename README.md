@@ -10,7 +10,7 @@
 
 Software Engineering student interested in building practical applications, understanding complex systems, and developing reliable software.
 
-My interests include software development, application security, and cloud computing. Currently exploring AWS, Linux, DevOps, Rust, and Solana.
+ Currently exploring AWS, Linux, DevOps, Rust, and Solana.
 
 ---
 
@@ -39,14 +39,6 @@ My interests include software development, application security, and cloud compu
 **Tools & Blockchain**
 
 <img src="https://skillicons.dev/icons?i=git,solana&theme=dark" alt="Tools and blockchain"/>
-
----
-
-## Training & Education
-
-- **INSA Cybersecurity Summer Camp** — CTC, 5th Batch
-- **5 Million Ethiopian Coders** — Completed
-- **Solana Rust Bootcamp** — Dev3pack, Ongoing
 
 ---
 
