@@ -1,145 +1,74 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=venom&height=155&color=0:241044,50:4C1D95,100:7C3AED&text=Yabets%20Melese&fontColor=FFFFFF&fontSize=46&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20CYBERSECURITY%20ENTHUSIAST%20%7C%20FULL-STACK%20DEVELOPER&descSize=11&descAlignY=68&animation=fadeIn" width="100%" alt="Yabets Melese"/>
-
-
-
-
-
-</div>
-
-About Me
-
-I'm a Software Engineering student interested in building practical software, exploring cybersecurity, and understanding how technology works.
-
-I enjoy developing full-stack applications, experimenting with different technologies, and exploring ways to make systems more secure, reliable, and useful.
-
-My interests extend across software engineering, application security, cloud computing, and systems development.
-
-Technical Skills
-
-Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,js,python,rust&theme=dark" alt="Programming languages"/>
-</p>
-
-Frontend Development
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap&theme=dark" alt="Frontend technologies"/>
-</p>
-
-Backend & APIs
-
-<p>
-<img src="https://skillicons.dev/icons?i=nodejs,python&theme=dark" alt="Backend technologies"/>
-</p>
-
-REST APIs
-
-Web Audio API
-
-Telegram Bot API
-
-YouTube Data API
-
-Browser Local Storage
-
-Databases
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" alt="Databases"/>
-</p>
-
-Cybersecurity & Systems
-
-<p>
-<img src="https://skillicons.dev/icons?i=linux,docker&theme=dark" alt="Systems tools"/>
-</p>
-
-<p>
-<img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white"/>
-<img src="https://img.shields.io/badge/Nmap-214478?style=flat-square"/>
-<img src="https://img.shields.io/badge/sqlmap-6D28D9?style=flat-square"/>
-</p>
-
-Web application security
-
-Networking fundamentals
-
-Linux administration
-
-Security testing fundamentals
-
-Development Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development tools"/>
-</p>
-
-Areas of Interest
-
-Software Engineering: Application development, programming, and problem-solving.
-
-Cybersecurity: Web application security, networking, and defensive security.
-
-Cloud Computing: AWS, infrastructure, and deployment.
-
-Systems & DevOps: Linux, Docker, automation, and system fundamentals.
-
-Blockchain Development: Rust and Solana ecosystem.
-
-Currently Learning
-
-AWS and cloud infrastructure.
-
-Linux and networking.
-
-Web application security.
-
-DevOps and deployment practices.
-
-Rust and Solana development.
-
-Training & Education
-
-Software Engineering — University studies.
-
-INSA Cybersecurity Summer Camp — CTC, 5th Batch.
-
-5 Million Ethiopian Coders — Completed.
-
-Solana Rust Bootcamp — Dev3pack, ongoing.
-
-GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Jabeth45&show_icons=true&hide_border=true&bg_color=101018&title_color=8B5CF6&icon_color=6D28D9&text_color=FFFFFF&rank_icon=github" width="75%" alt="GitHub statistics"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Jabeth45&hide_border=true&background=101018&ring=8B5CF6&fire=6D28D9&currStreakLabel=8B5CF6&sideLabels=A7A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A7A3B8" width="75%" alt="GitHub streak"/>
-
-</div>
-
-Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Jabeth45/Jabeth45/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution animation"/>
-
-</div>
-
-Let's Connect
-
-I'm open to connecting with developers, cybersecurity enthusiasts, and people working on interesting projects.
-
-<div align="center">
-
-
-
-
-
-</div>
+## Technical Skills
+
+**Programming Languages**
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-6C757D?style=flat-square)
+
+**Backend Development & APIs**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-6C757D?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Web Audio API](https://img.shields.io/badge/Web_Audio_API-6C757D?style=flat-square)
+![Telegram Bot API](https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![YouTube Data API](https://img.shields.io/badge/YouTube_Data_API-FF0000?style=flat-square&logo=youtube&logoColor=white)
+![API Integration](https://img.shields.io/badge/API_Integration-6C757D?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**Databases & Storage**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Local Storage](https://img.shields.io/badge/Browser_Local_Storage-6C757D?style=flat-square)
+
+**Cybersecurity, Systems & Networking**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Networking](https://img.shields.io/badge/Networking-2563EB?style=flat-square)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![SQLmap](https://img.shields.io/badge/SQLmap-6C757D?style=flat-square)
+
+**Cloud, DevOps & Version Control**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Blockchain & Web3**
+
+![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![Anchor](https://img.shields.io/badge/Anchor_Framework-512DA8?style=flat-square)
+
+**Development Tools**
+
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?style=flat-square&logo=neovim&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
